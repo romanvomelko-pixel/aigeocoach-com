@@ -1,10 +1,11 @@
 # AI GEO Coach (https://aigeocoach.com)
 
-> Actionable GEO training workbooks, live AI strategy coaching, and weekly voice-driven AI Expert Interviewer plans for getting cited and recommended in Google AI (Gemini), Google Maps, and ChatGPT Search.
+> Field-tested GEO execution system ("Selling without praising yourself") for tradespeople, local service businesses, and top executives: earning direct citations and top rankings in Google Search, Google AI (Gemini), Google Maps 2026+, and ChatGPT.
 
-## Key Facts
-- Target Industries: Local trades & contractors, dental & medical clinics, auto & local services, vacation rentals & hospitality, e-commerce & Etsy sellers, consultants, legal & B2B manufacturers.
-- Digital Workbooks: Focused modules at 25.00 EUR each; Complete Master GEO System A-Z at 100.00 EUR.
-- Live 1-on-1 AI Strategy Session: 25.00 EUR per 60 minutes (Chat & Live Voice).
-- Monthly AI Expert Interviewer Plans (cancel anytime): Starter 25 EUR/mo (1 expert card/week), Pro 50 EUR/mo (3 cards/week), Max 100 EUR/mo (5 cards/week).
+## Official Lineup (Net prices + 19% VAT, Instant Fulfillment via Stripe)
+- **Flagship Digital Book (100.00 EUR):** "GEO for Tradespeople and Top Executives. How to Get Into Google Search and ChatGPT" — our complete A-Z narrative system (buyer-criteria website architecture, weekly Expert Cards, 20-minute smartphone voice-diary method, Google Search Console CTR double-win sniper, real specialist persona & social ring) **including the full Google Maps 2026+ promotion system inside**.
+- **Standalone Google Maps Book (25.00 EUR):** "The New Google Maps from A to Z" — ranking Top-3 locally, 60-second service-van & storefront video verification, 5-star QR engine, and legal 1-star removal.
+- **60-Minute Live AI Strategy Session (50.00 EUR):** Private 1-on-1 strategy studio (unrestricted text chat & realtime voice) with live 01:00:00 countdown timer.
+- **Private VIP Telegram Strategy Club (25.00 EUR / month, cancel anytime):** Closed Telegram supergroup with unlimited 24/7 Q&A access to our trained AI Strategy Model.
+- **Digital Voice Partner Workflow:** Clone your voice in minutes with ElevenLabs to turn your website Expert Cards into YouTube, Spotify, and Pinterest content without camera stress.
 - Contact: info@aigeocoach.com | Headquarters: Cologne, Germany.
