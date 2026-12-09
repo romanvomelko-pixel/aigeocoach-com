@@ -281,6 +281,61 @@ h1, h2, h3, h4 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word
 .chain-step h4 { margin: 0 0 6px; font-size: 1.08rem; }
 .chain-step p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
 
+/* Paid 50 EUR / 60-Min (01:00:00) AI Coach Studio Showcase (Locked until Stripe payment) */
+.coach-studio {
+  background: radial-gradient(circle at 80% 0%, #172554 0%, #0b1120 70%);
+  border: 2px solid rgba(52, 211, 153, 0.45);
+  border-radius: 22px;
+  padding: 26px;
+  color: #f8fafc;
+  box-shadow: 0 22px 54px rgba(11, 17, 32, 0.28);
+}
+.studio-bar {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 12px; padding-bottom: 16px; margin-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.studio-id { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1rem; }
+.pulse-dot {
+  width: 11px; height: 11px; border-radius: 50%; background: #10b981;
+  box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.22); flex-shrink: 0;
+}
+.studio-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.timer-badge {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: rgba(16, 185, 129, 0.16); border: 1.5px solid #34d399;
+  color: #6ee7b7; font-weight: 800; font-size: 1.02rem; padding: 6px 15px;
+  border-radius: 999px; font-variant-numeric: tabular-nums; letter-spacing: 0.03em;
+}
+.rate-badge {
+  display: inline-flex; align-items: center;
+  background: rgba(59, 130, 246, 0.2); border: 1px solid rgba(96, 165, 250, 0.5);
+  color: #bfdbfe; font-weight: 800; font-size: 0.86rem; padding: 6px 13px; border-radius: 999px;
+}
+.studio-modes {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px;
+}
+.studio-mode-card {
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 14px; padding: 16px 18px;
+}
+.studio-mode-card strong { display: block; color: #fff; font-size: 0.98rem; margin-bottom: 5px; }
+.studio-mode-card span { color: #cbd5e1; font-size: 0.9rem; line-height: 1.52; display: block; }
+.studio-preview-msg {
+  background: rgba(15, 23, 42, 0.82); border: 1px solid rgba(52, 211, 153, 0.28);
+  border-radius: 14px; padding: 16px 18px; color: #e2e8f0; font-size: 0.95rem;
+  line-height: 1.6; margin-bottom: 16px;
+}
+.studio-locked-bar {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  background: rgba(7, 11, 20, 0.72); border: 1px dashed rgba(148, 163, 184, 0.38);
+  border-radius: 14px; padding: 12px 14px; text-decoration: none; color: #cbd5e1;
+}
+.studio-locked-input {
+  flex: 1; min-width: 200px; font-size: 0.93rem; color: #94a3b8;
+  display: flex; align-items: center; gap: 8px;
+}
+
 /* ElevenLabs Voice Partner Box */
 .voice-partner {
   background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
@@ -340,7 +395,8 @@ details.faq-item p { margin: 12px 0 0; color: var(--ink-soft); font-size: 0.95re
 }
 
 @media (max-width: 860px) {
-  .ba-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .ba-grid, .grid-2, .grid-3, .studio-modes { grid-template-columns: 1fr; }
+  .coach-studio { padding: 20px 16px; }
   .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
   .nav-links {
     display: none; position: absolute; top: 66px; left: 0; right: 0;
@@ -383,9 +439,9 @@ details.faq-item p { margin: 12px 0 0; color: var(--ink-soft); font-size: 0.95re
     <nav class="nav-links" id="navLinks">
       <a href="#concept" onclick="closeMenu()">Our Concept</a>
       <a href="#chain" onclick="closeMenu()">The Authority Chain</a>
+      <a href="#ai-coach" onclick="closeMenu()">⏱ AI Coach (€50/hr)</a>
       <a href="#voice" onclick="closeMenu()">AI Voice</a>
-      <a href="#faq" onclick="closeMenu()">FAQ</a>
-      <a href="#offers" class="nav-cta" onclick="closeMenu()">Books &amp; AI Coach →</a>
+      <a href="#offers" class="nav-cta" onclick="closeMenu()">Books &amp; Pricing →</a>
       <a href="https://kigeocoach.de/" class="lang-pill" lang="de">🇩🇪 DE</a>
     </nav>
   </div>
@@ -405,7 +461,7 @@ details.faq-item p { margin: 12px 0 0; color: var(--ink-soft); font-size: 0.95re
       </div>
       <div class="cta-row">
         <a href="#offers" class="btn btn-primary">📘 View Flagship Book (€100) &amp; All 4 Offers&nbsp;→</a>
-        <a href="https://buy.stripe.com/14A5kE1nW2RAbs1fiP3Je09" class="btn btn-secondary">⏱ Book 60-Min Live AI Coach (€50*)&nbsp;→</a>
+        <a href="#ai-coach" class="btn btn-secondary">⏱ Live AI Coach Studio (€50/hr · 01:00:00 Timer)&nbsp;→</a>
       </div>
     </div>
   </section>
@@ -502,8 +558,59 @@ details.faq-item p { margin: 12px 0 0; color: var(--ink-soft); font-size: 0.95re
     </div>
   </section>
 
+  <!-- DEDICATED 50 EUR / HOUR PAID AI STRATEGY COACH STUDIO SECTION (01:00:00 TIMER) -->
+  <section class="section" id="ai-coach">
+    <div class="container">
+      <span class="sec-eyebrow">Private 1-on-1 Tailored Execution · €50.00 per Hour (+ VAT)</span>
+      <h2 class="sec-title">Our Live AI Strategy Coach with 01:00:00 Timer (Text &amp; Realtime Voice)</h2>
+      <p class="sec-lead">
+        Want to go beyond reading and map out your exact business live step by step? Book a full 60-minute session inside our private <strong>AI Strategy Studio (€50.00 net / 60 minutes)</strong> — immediately after Stripe checkout, your personal workspace unlocks automatically:
+      </p>
+
+      <div class="coach-studio">
+        <div class="studio-bar">
+          <div class="studio-id">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>AI GEO Coach · Private 60-Minute Live Strategy Studio</span>
+          </div>
+          <div class="studio-badges">
+            <span class="timer-badge">⏱ 01:00:00 Live Timer</span>
+            <span class="rate-badge">€50.00 / Hour + VAT</span>
+          </div>
+        </div>
+
+        <div class="studio-preview-msg">
+          <strong>What our trained Master GEO AI Coach builds with you during your 60 minutes:</strong><br />
+          1. Full diagnosis of your Google Maps listing, current website copy, and local or national competitors.<br />
+          2. Tailored rewrite of your offer into our <em>“Selling Without Praising Yourself”</em> buyer-criteria framework with concrete industry examples.<br />
+          3. Ready-to-publish topic &amp; structure plan for your first weekly Expert Cards, named specialist anchor, and cloned AI voice workflow.<br />
+          <span style="color:#6ee7b7;font-weight:700;">Fair Timer Rule: Your 60 minutes (01:00:00 countdown) only start ticking the second you send your first message or start the voice call inside the unlocked studio.</span>
+        </div>
+
+        <div class="studio-modes">
+          <div class="studio-mode-card">
+            <strong>💬 Mode 1: Unrestricted Strategy Text Chat</strong>
+            <span>Paste your current website copy, service list, or buyer questions directly into the studio to draft and save ready-to-use Expert Cards.</span>
+          </div>
+          <div class="studio-mode-card">
+            <strong>🎙️ Mode 2: Two-Way Realtime Voice Call</strong>
+            <span>Speak naturally via microphone on your phone or laptop just like a live consulting call — switch between voice and text anytime.</span>
+          </div>
+        </div>
+
+        <a href="https://buy.stripe.com/14A5kE1nW2RAbs1fiP3Je09" class="studio-locked-bar" aria-label="Unlock 60-Minute Live AI Coach Studio for 50 EUR net via Stripe">
+          <div class="studio-locked-input">
+            <span>🔒</span>
+            <span>Studio chat input &amp; live voice microphone unlock immediately after Stripe payment (€50.00 + 19% VAT)…</span>
+          </div>
+          <span class="btn btn-primary" style="margin:0;">🔓 Unlock 60-Minute AI Coach (€50*)&nbsp;→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ALL 4 OFFICIAL PAID OFFERS WITH DIRECT STRIPE CHECKOUT -->
-  <section class="section" id="offers">
+  <section class="section section-alt" id="offers">
     <div class="container">
       <span class="sec-eyebrow">Transparent B2B Pricing · Instant Unlock via Stripe</span>
       <h2 class="sec-title">Our 2 Practical Digital Books, 60-Minute Live AI Session &amp; Private VIP Club</h2>
@@ -611,7 +718,7 @@ details.faq-item p { margin: 12px 0 0; color: var(--ink-soft); font-size: 0.95re
   </section>
 
   <!-- ELEVENLABS ARTIFICIAL VOICE PARTNER SECTION -->
-  <section class="section section-alt" id="voice">
+  <section class="section" id="voice">
     <div class="container">
       <div class="voice-partner">
         <span class="eyebrow" style="margin-bottom:8px;">🎙️ Your Effortless Step Into Social Media · Recommended Voice Stack</span>
@@ -641,7 +748,7 @@ details.faq-item p { margin: 12px 0 0; color: var(--ink-soft); font-size: 0.95re
   </section>
 
   <!-- FAQ -->
-  <section class="section" id="faq">
+  <section class="section section-alt" id="faq">
     <div class="container reading-col">
       <span class="sec-eyebrow">Clear Answers Before You Start</span>
       <h2 class="sec-title">Frequently Asked Questions</h2>
